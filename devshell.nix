@@ -1,10 +1,15 @@
 { pkgs }:
 pkgs.mkShell {
+  # Add build dependencies
   packages = [
     pkgs.go
   ];
 
-  env = {
-    CUSTOM_ENV = "yes :)";
-  };
+  # Add environment variables
+  env = { };
+
+  # Load custom bash code
+  shellHook = ''
+
+  '';
 }
